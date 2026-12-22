@@ -6,7 +6,6 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import UnforgettableDays from './components/UnforgettableDays';
 import GamesSection from './components/GamesSection';
-import CompatibilityTest from './components/CompatibilityTest';
 import MemoriesGallery from './components/MemoriesGallery';
 import FriendshipWall from './components/FriendshipWall';
 import DailyChallenges from './components/DailyChallenges';
@@ -102,27 +101,27 @@ export default function App() {
 
   const saveSpecialDates = (next) => {
     setSpecialDates(next);
-    try { localStorage.setItem('ff_special_dates', JSON.stringify(next)); } catch {}
+    try { localStorage.setItem('ff_special_dates', JSON.stringify(next)); } catch { }
   };
 
   const saveMemories = (next) => {
     setMemories(next);
-    try { localStorage.setItem('ff_memories', JSON.stringify(next)); } catch {}
+    try { localStorage.setItem('ff_memories', JSON.stringify(next)); } catch { }
   };
 
   const saveAlbums = (next) => {
     setAlbums(next);
-    try { localStorage.setItem('ff_albums', JSON.stringify(next)); } catch {}
+    try { localStorage.setItem('ff_albums', JSON.stringify(next)); } catch { }
   };
 
   const saveWall = (next) => {
     setWallMessages(next);
-    try { localStorage.setItem('ff_wall', JSON.stringify(next)); } catch {}
+    try { localStorage.setItem('ff_wall', JSON.stringify(next)); } catch { }
   };
 
   const saveChallenges = (next) => {
     setCompletedChallenges(next);
-    try { localStorage.setItem('ff_challenges_done', JSON.stringify(next)); } catch {}
+    try { localStorage.setItem('ff_challenges_done', JSON.stringify(next)); } catch { }
   };
 
   const addArcadePoints = (pts) => {
@@ -234,8 +233,6 @@ export default function App() {
           totalPoints={arcadePoints}
           onAddPoints={addArcadePoints}
         />
-
-        <CompatibilityTest />
 
         <MemoriesGallery
           memories={memories}

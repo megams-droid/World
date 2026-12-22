@@ -6,7 +6,6 @@ const NAV_LINKS = [
   { label: 'Home', emoji: '🏠', href: '#home' },
   { label: 'Unforgettable Days', emoji: '📅', href: '#dates' },
   { label: 'Games', emoji: '🎮', href: '#games' },
-  { label: 'Quiz', emoji: '💞', href: '#compatibility' },
   { label: 'Memories', emoji: '📸', href: '#memories' },
   { label: 'Wall', emoji: '💌', href: '#wall' },
   { label: 'Challenges', emoji: '✨', href: '#challenges' },
@@ -81,11 +80,10 @@ export default function Navbar({ isMuted, onToggleMute, palette, onChangePalette
                   sound.playPop();
                   setActiveHref(item.href);
                 }}
-                className={`px-2.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition-all flex items-center gap-1 ${
-                  active
-                    ? 'bg-gradient-to-r from-pink-500 via-purple-500 to-sky-500 text-white shadow-sm'
-                    : 'text-slate-700 hover:text-pink-600 hover:bg-pink-50'
-                }`}
+                className={`px-2.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition-all flex items-center gap-1 ${active
+                  ? 'bg-gradient-to-r from-pink-500 via-purple-500 to-sky-500 text-white shadow-sm'
+                  : 'text-slate-700 hover:text-pink-600 hover:bg-pink-50'
+                  }`}
               >
                 <span>{item.emoji}</span>
                 <span>{item.label}</span>
@@ -99,11 +97,10 @@ export default function Navbar({ isMuted, onToggleMute, palette, onChangePalette
           <button
             onClick={handleMelody}
             title={melodyOn ? 'Pause Ambient Chimes' : 'Play Soft Chimes'}
-            className={`p-2 rounded-full border text-xs font-bold flex items-center gap-1 transition-all ${
-              melodyOn
-                ? 'bg-gradient-to-r from-pink-500 to-purple-500 text-white border-transparent shadow-sm'
-                : 'bg-white/90 text-purple-600 border-pink-200 hover:bg-pink-50'
-            }`}
+            className={`p-2 rounded-full border text-xs font-bold flex items-center gap-1 transition-all ${melodyOn
+              ? 'bg-gradient-to-r from-pink-500 to-purple-500 text-white border-transparent shadow-sm'
+              : 'bg-white/90 text-purple-600 border-pink-200 hover:bg-pink-50'
+              }`}
           >
             <Music className={`w-4 h-4 ${melodyOn ? 'animate-bounce' : ''}`} />
           </button>
@@ -143,9 +140,8 @@ export default function Navbar({ isMuted, onToggleMute, palette, onChangePalette
                       onChangePalette(p.id);
                       setShowPalettes(false);
                     }}
-                    className={`w-full flex items-center gap-2 px-2.5 py-2 rounded-xl text-xs font-bold transition-all ${
-                      palette === p.id ? 'bg-pink-50 text-pink-700' : 'text-slate-700 hover:bg-slate-50'
-                    }`}
+                    className={`w-full flex items-center gap-2 px-2.5 py-2 rounded-xl text-xs font-bold transition-all ${palette === p.id ? 'bg-pink-50 text-pink-700' : 'text-slate-700 hover:bg-slate-50'
+                      }`}
                   >
                     <span className={`w-4 h-4 rounded-full bg-gradient-to-tr ${p.swatch} border border-white shadow-sm`} />
                     <span>{p.label}</span>
@@ -193,11 +189,10 @@ export default function Navbar({ isMuted, onToggleMute, palette, onChangePalette
                   setActiveHref(item.href);
                   setMobileOpen(false);
                 }}
-                className={`px-3 py-2.5 rounded-xl text-xs font-bold flex items-center gap-1.5 border transition-all ${
-                  activeHref === item.href
-                    ? 'bg-gradient-to-r from-pink-500 to-purple-500 text-white border-transparent shadow-sm'
-                    : 'bg-pink-50/50 text-slate-700 border-pink-100 hover:bg-pink-100/70'
-                }`}
+                className={`px-3 py-2.5 rounded-xl text-xs font-bold flex items-center gap-1.5 border transition-all ${activeHref === item.href
+                  ? 'bg-gradient-to-r from-pink-500 to-purple-500 text-white border-transparent shadow-sm'
+                  : 'bg-pink-50/50 text-slate-700 border-pink-100 hover:bg-pink-100/70'
+                  }`}
               >
                 <span>{item.emoji}</span>
                 <span>{item.label}</span>
